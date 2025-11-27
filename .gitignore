@@ -1,0 +1,29 @@
+# Build folders
+build/
+*/build/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.ninja
+*.ninja_deps
+*.ninja_log
+
+# Compiled binaries
+*.exe
+*.obj
+*.o
+*.a
+*.so
+*.dll
+
+# VSCode settings
+.vscode/
+
+# Logs
+*.log
+
+# Database sample files (optional)
+BankSystem/Database/*.txt
